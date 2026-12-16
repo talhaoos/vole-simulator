@@ -1,0 +1,9 @@
+OUTPUT:
+  FE
+  -2
+  1.0
+FINAL STATE:
+  HALT at PC=10 after 9 steps
+  R0=00 R1=FE R2=FE R3=80 R4=58 R5=00 R6=00 R7=00
+  R8=00 R9=00 RA=00 RB=00 RC=00 RD=00 RE=00 RF=00
+  Changed memory: [80]=FE

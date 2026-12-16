@@ -1,0 +1,8 @@
+; Direct addressing and three output formats
+00: 2141  ; load the byte into R1
+02: 3180  ; write R1 to address 80
+04: 1280  ; read that byte back into R2
+06: F200  ; hexadecimal
+08: F201  ; signed decimal
+0A: F202  ; ASCII
+0C: C000  ; halt

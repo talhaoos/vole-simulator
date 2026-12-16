@@ -1,0 +1,10 @@
+; Indirect addressing, signed byte and floating-point output
+00: 2380  ; R3 holds the destination address
+02: 21FE  ; R1 holds the data
+04: E103  ; store R1 through R3
+06: D203  ; load R2 through R3
+08: F200  ; hexadecimal
+0A: F201  ; signed decimal
+0C: 2458  ; load a float8 bit pattern
+0E: F403  ; floating-point output
+10: C000  ; halt
