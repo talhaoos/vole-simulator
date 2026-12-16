@@ -1,0 +1,5 @@
+; 4.0 (78) + 4.0 (78) = 8.0 -> Us 3'u astigindan FLOAT OVERFLOW ile durur
+00: 2178 ; R1 <- 4.0
+02: 2278 ; R2 <- 4.0
+04: 6312 ; R3 <- R1 + R2 (FLOAT OVERFLOW at PC=04)
+06: C000 ; HALT (Buraya ulasilmamali)
