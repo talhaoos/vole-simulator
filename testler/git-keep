@@ -1,5 +1,0 @@
-mkdir testler 
-touch testler/.gitkeep
-git add testler
-git commit -m "testler"
-git push
